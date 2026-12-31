@@ -315,6 +315,7 @@ Cette liste recense les **meilleurs outils, modèles, articles, datasets et ress
 | ![](https://img.shields.io/badge/Algos_AI-Guide_EC-purple?style=flat-square) | Guide | Guide complet de l'IA pour les experts-comptables | [algos-ai.com](https://algos-ai.com/ia-pour-les-experts-comptables/) |
 | ![](https://img.shields.io/badge/LeMagIT-Cas_d'usage-grey?style=flat-square) | Article | Cas d'usage de l'IA dans les outils comptables et financiers | [lemagit.fr](https://www.lemagit.fr/conseil/IA-appliquee-aux-outils-comptables-et-financiers-les-cas-dusages) |
 | ![](https://img.shields.io/badge/NoCodeFactory-Top_10-yellow?style=flat-square) | Classement | Top 10 des agents IA finance et comptabilité en 2025 | [nocodefactory.fr](https://www.nocodefactory.fr/blog/top-10-des-agents-ia-pour-la-comptabilite-et-la-finance-en-2025) |
+| Reconstituer une réponse financière | Étude de cas | Comparer le chiffre annoncé par un modèle avec la ligne du document financier qui le justifie. | [Guide en français](https://github.com/neomundi-io/neomundi-use-cases/blob/main/evidence/one-measure-three-results/README_FR.md) |
 
 ---
 
